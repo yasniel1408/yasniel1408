@@ -5,7 +5,7 @@
 
   <h1>⚡ Yasniel Fajardo Egues ⚡</h1>
   <h3>Technical Lead • Solutions Architect • ☁️ AWS & GCP • 🤖 AI Innovator</h3>
-  <a href="https://www.yasniel.com/" target="_blank"><b>🌐 Portafolio → yasniel.com</b></a>
+  
 </div>
 
 <p align="center">
